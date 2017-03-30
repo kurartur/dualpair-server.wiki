@@ -1,0 +1,1 @@
+`docker run --detach --env="MYSQL_ROOT_PASSWORD=password" --name=mysql -v /home/user/mysql:/var/lib/mysql mysql:5.7.16`
